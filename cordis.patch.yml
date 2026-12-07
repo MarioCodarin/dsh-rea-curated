@@ -1,0 +1,7 @@
+# Mount the curated REA bridge once at profile level.
+#
+# The bundle only inserts its own row; it does not patch the roster. Profiles that
+# want the Android RE tool surface stack `dsh-rea-curated` in `dsh.profile.bundles`.
+- insert:
+    - id: rea-curated
+      name: dsh-rea-curated
